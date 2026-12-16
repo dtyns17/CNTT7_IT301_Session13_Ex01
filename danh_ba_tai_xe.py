@@ -1,5 +1,4 @@
 class DriverTable:
-    # Bảng băm chaining: mỗi ô là list các cặp [mã tài xế, tên tài xế].
     def __init__(self, capacity=8):
         self._capacity = capacity
         self._buckets = [[] for _ in range(capacity)]
